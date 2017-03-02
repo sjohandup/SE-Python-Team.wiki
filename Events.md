@@ -23,8 +23,8 @@
   - Inter Varsity cups
 
 ## Module Functionality
-
-- Push Notifications
+- View, save, delete events
+- Push Notifications 
 - Collect information/ Store information
 - Alert reminders
 - Share on social media
@@ -33,7 +33,7 @@
 ## Tasks To Do:
 ## Azhar
 - Academics, Religious & Sport Events
-- Push Notifications, 
+- Push Notifications
 - Collect/Store information
 
 ## Maria
