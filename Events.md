@@ -30,13 +30,13 @@
 - Share on social media
 - Sync with calendar
 
-## Tasks To Do
-#Azhar
+## Tasks To Do:
+## Azhar
 - Academics, Religious & Sport Events
 - Push Notifications, 
 - Collect/Store information
 
-#Maria
+## Maria
 - Cultural and social Events
 - Share on social media 
 - Sync with calendar
