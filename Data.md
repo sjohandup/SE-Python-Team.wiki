@@ -7,6 +7,9 @@ Brainstorming for Data subsystem goes here
 When transferring data from point A to point B, it is crucial that the integrity of every piece of information be maintained and accounted for.  One piece of misinformation could very well mean the difference between the locations of two different class rooms or even completely different buildings.  One of the applications features is to ensure the fastest route, which relies heavily on making the right decisions based on the data it receives, therefore if the information is not accurate or even correct, the user could end up late to their desired destination.  
 
 ##Robustness
+All functionality of NavUP must work correctly even under exceptional conditions; The most important being correctness when there is no Wi-Fi connection, extremely slow Internet connectivity or low availability of resources on either the host system for each access channel or the server.
+	
+The data module should provide means of communication even when the server is under strain in order to be robust. This may be done in terms of a pipeline system where messages are queued and receipt of them are acknowledged, along with the error detection and correction discussed under Reliability.
 
 ##Efficiency
 Sending data between remote locations relies heavily on the network traffic and its capabilities/limitations.  Thus the idea would be to put the least amount of stress and congestion on that network and only make strategic requests from client to server.  The idea would be to make relatively frequent requests to small yet crucial information, and much less frequent requests to information that is less likely to change within a small period of time.  
