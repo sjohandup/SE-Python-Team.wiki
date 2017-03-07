@@ -1,7 +1,7 @@
 Brainstorming for Data subsystem goes here
 
 
-#Quality Attributes Relevant to Data
+#Software System Attributes Relevant to Data
 
 ##Reliability
 When transferring data from point A to point B, it is crucial that the integrity of every piece of information be maintained and accounted for.  One piece of misinformation could very well mean the difference between the locations of two different class rooms or even completely different buildings.  One of the applications features is to ensure the fastest route, which relies heavily on making the right decisions based on the data it receives, therefore if the information is not accurate or even correct, the user could end up late to their desired destination.  
