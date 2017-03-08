@@ -1,8 +1,8 @@
 External interface Requirements
 
 1) User Interface
-Describe the logical characteristics of each user interface that the system needs. Some possible items to include are
-NavUp's user interface is clear, simple to understand, concise, familiar, responsive, attractive and easy to use. It is designed to the standard guids specified by googles materiel design.
+
+NavUp's user interface is clear, simple to understand, concise, familiar, responsive, attractive and easy to use. It is designed to the standard guides specified by googles materiel design on mobile devices. This ensures that the user has a stress free experience when interacting with it. 
 
 * References to GUI standards or product family style guides that are to be followed.
 
