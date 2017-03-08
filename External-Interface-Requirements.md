@@ -2,7 +2,7 @@ External interface Requirements
 
 1) User Interface
 
-NavUp's user interface is clear, simple to understand, concise, familiar, responsive, attractive and easy to use. It is designed to the standard guides specified by googles materiel design on mobile devices. This ensures that the user has a stress free experience when interacting with it. 
+NavUp's user interface is clear, simple to understand, concise, familiar, responsive, attractive and easy to use. It is designed to the standard guides specified by googles materiel design on mobile devices. This ensures that the user has a stress free experience when interacting with it. The application is effective, efficient resulting in a satisfied user.
 
 * References to GUI standards or product family style guides that are to be followed.
 
