@@ -6,6 +6,12 @@ There is a wiki page for each of the subsystems where idea from brainstorming ca
 
 [Events](Events)
 
+[External Interface Requirements](External Interface Requirements)
+
+[Nonfunctional Requirements](Nonfunctional Requirements)
+
 [Points of Interest](Points of Interest)
+
+[Quality Attributes](Quality Attributes)
 
 [User Management](User Management)
